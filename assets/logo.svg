@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Building mark">
+  <rect width="64" height="64" rx="13" fill="#fff3e9"/>
+  <path d="M12 48V32l10-6v22M22 48V17l13-7v38M35 48V26l16 8v14" fill="none" stroke="#17334d" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18 34v4m10-19v5m0 6v5m12 2v5m7-2v4" stroke="#f26a1b" stroke-width="3.3" stroke-linecap="round"/>
+  <path d="M10 49h44" stroke="#f26a1b" stroke-width="3" stroke-linecap="round"/>
+</svg>
