@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= e(field($general, 'site_name', 'Construction Portfolio')) ?></title>
-  <meta name="description" content="Trusted construction partner: residential, commercial and infrastructure projects.">
+  <meta name="description" content="<?= e(field($general, 'meta_description', 'Trusted construction partner: residential, commercial and infrastructure projects.')) ?>">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
@@ -29,11 +29,11 @@
 
     <div class="collapse navbar-collapse" id="mainNav">
       <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#home"><?= e(field($general, 'nav_home', 'Home')) ?></a></li>
+        <li class="nav-item"><a class="nav-link" href="#about"><?= e(field($general, 'nav_about', 'About')) ?></a></li>
+        <li class="nav-item"><a class="nav-link" href="#services"><?= e(field($general, 'nav_services', 'Services')) ?></a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects"><?= e(field($general, 'nav_projects', 'Projects')) ?></a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact"><?= e(field($general, 'nav_contact', 'Contact')) ?></a></li>
       </ul>
       <div class="d-flex align-items-center gap-3">
         <span class="nav-phone">

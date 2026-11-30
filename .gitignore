@@ -4,3 +4,5 @@ config/db.php
 .idea/
 *.log
 *.zip
+assets/uploads/*
+!assets/uploads/.htaccess

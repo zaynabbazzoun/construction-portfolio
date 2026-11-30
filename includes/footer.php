@@ -27,7 +27,7 @@ $contactIconMap = ['phone' => 'telephone', 'mail' => 'envelope', 'map-pin' => 'g
     </div>
     <div class="site-footer-bottom">
       <span><?= e(field($general, 'site_name', 'Construction Portfolio')) ?></span>
-      <span>Construction portfolio</span>
+      <span><?= e(field($general, 'footer_text', 'Construction portfolio')) ?></span>
     </div>
   </div>
 </footer>

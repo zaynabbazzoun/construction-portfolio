@@ -209,3 +209,24 @@ WHERE section = 'services'
   );
 
 COMMIT;
+
+CREATE TABLE IF NOT EXISTS `admins` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `username` varchar(80) NOT NULL,
+  `password_hash` varchar(255) NOT NULL,
+  `failed_attempts` int(11) NOT NULL DEFAULT 0,
+  `locked_until` datetime DEFAULT NULL,
+  `last_login` datetime DEFAULT NULL,
+  `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `uq_admin_username` (`username`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+INSERT IGNORE INTO `section_content` (`section`, `field_key`, `field_value`) VALUES
+('general', 'nav_home', 'Home'),
+('general', 'nav_about', 'About'),
+('general', 'nav_services', 'Services'),
+('general', 'nav_projects', 'Projects'),
+('general', 'nav_contact', 'Contact'),
+('general', 'footer_text', 'Construction portfolio'),
+('general', 'meta_description', 'Trusted construction partner: residential, commercial and infrastructure projects.');

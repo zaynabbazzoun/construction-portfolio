@@ -14,8 +14,8 @@ $features = getItems($pdo, 'about');
 
       <div class="col-lg-5">
         <div class="about-images">
-          <img class="about-img-main" src="<?= e(field($about, 'image_main')) ?>" alt="Construction worker on a timber frame">
-          <img class="about-img-second" src="<?= e(field($about, 'image_secondary')) ?>" alt="Crane at a building site">
+        <img class="about-img-main" src="<?= e(field($about, 'image_main')) ?>" alt="<?= e(field($about, 'image_main_alt')) ?>">
+        <img class="about-img-second" src="<?= e(field($about, 'image_secondary')) ?>" alt="<?= e(field($about, 'image_secondary_alt')) ?>">
           <div class="about-badge">
             <strong><?= e(field($about, 'badge_number')) ?></strong>
             <span><?= e(field($about, 'badge_label')) ?></span>
